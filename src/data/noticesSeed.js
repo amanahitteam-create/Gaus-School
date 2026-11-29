@@ -1,0 +1,5 @@
+export const noticesSeed = [
+  { id: "notice-1", title: "Admission Notice (Demo Content)", category: "Admission", description: "Official admission notice details will be published here once confirmed by the school.", publishDate: "2026-11-01", attachment: "", status: "Published", showOnHome: true },
+  { id: "notice-2", title: "Academic Announcement (Demo Content)", category: "Academic", description: "Official academic announcements will be published here once confirmed by the school.", publishDate: "2026-11-05", attachment: "", status: "Published", showOnHome: true },
+  { id: "notice-3", title: "General Notice (Demo Content)", category: "General", description: "General school notices will be published here once confirmed by the school.", publishDate: "2026-11-10", attachment: "", status: "Published", showOnHome: true },
+];
